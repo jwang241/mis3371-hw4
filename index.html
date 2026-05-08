@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coogs Care Patient Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Coogs Care Patient Registration</h1>
+    <p id="welcomeMessage">Welcome New User!</p>
+    <button id="newUserBtn" onclick="startNewUser()" style="display:none;">
+      Not you? Start as New User
+    </button>
+  </header>
+
+  <main>
+    <form id="patientForm">
+      <h2>Patient Information</h2>
+
+      <label>
+        First Name:
+        <input type="text" id="firstName" required>
+      </label>
+
+      <label>
+        Last Name:
+        <input type="text" id="lastName">
+      </label>
+
+      <label>
+        Email:
+        <input type="email" id="email">
+      </label>
+
+      <label>
+        Phone:
+        <input type="tel" id="phone">
+      </label>
+
+      <label>
+        Address:
+        <input type="text" id="address">
+      </label>
+
+      <label>
+        State:
+        <select id="state">
+          <option value="">Select State</option>
+        </select>
+      </label>
+
+      <label>
+        Reason for Visit:
+        <textarea id="reason"></textarea>
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" id="rememberMe" checked>
+        Remember Me
+      </label>
+
+      <button type="button" onclick="saveForm()">Submit / Save</button>
+      <button type="reset" onclick="clearFormData()">Clear Form</button>
+    </form>
+
+    <section class="iframe-section">
+      <h2>Helpful Health Information</h2>
+      <iframe 
+        src="https://www.cdc.gov"
+        width="100%"
+        height="300"
+        title="Health Information">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Coogs Care | MIS 3371 Homework 4</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
